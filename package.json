@@ -1,0 +1,13 @@
+{
+  "name": "codex-app-server-getting-started",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "getting-started": "node src/getting_started.ts",
+    "web": "node src/web_app.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
